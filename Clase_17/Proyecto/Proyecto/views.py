@@ -1,4 +1,4 @@
-from django.template import Template, Context 
+from django.template import Template, Context, loader
 from django.http import HttpResponse
 
 import datetime
@@ -31,3 +31,26 @@ def bienvenido_tpl(request):
     
     
     return HttpResponse(saludo)
+
+
+#________________________________________________________________
+
+def bienvenido_tpl2(request):
+    hoy = datetime.datetime.now()
+    nombre = "Amadeus" 
+    apellido = "Mozart"
+    notas = [7,8,9,6,10,9]
+    contexto = {"nombre": nombre, "apellido": apellido, "hoy": hoy,
+                "notas": notas}
+    
+    
+    
+    plantilla = loader.get_template("bienvenido_tpl.html")
+    respuesta = plantilla.render(contexto)
+    return HttpResponse(respuesta) 
+    
+    
+    
+    
+
+        

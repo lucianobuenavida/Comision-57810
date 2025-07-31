@@ -1,0 +1,7 @@
+setup.py
+Mi1Paquete.egg-info/PKG-INFO
+Mi1Paquete.egg-info/SOURCES.txt
+Mi1Paquete.egg-info/dependency_links.txt
+Mi1Paquete.egg-info/top_level.txt
+mipack01/__init__.py
+mipack01/modulo.py
