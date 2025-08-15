@@ -1,0 +1,30 @@
+{% extends 'entidades/index.html' %}
+
+
+{% block titulo %}
+<h1 class="mb-5">Cursos y Entrenamientos</h1>
+{% endblock titulo %}
+
+
+{% block contenido %}
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombre de Curso</th>
+            <th>Horarios</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for c in cursos_y_entrenamientos %}
+        <tr>
+            <td>{{ c.id}}</td>
+            <td>{{ c.nombre}}</td>
+            <td>{{ c.horario}}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+
+{% endblock contenido %}
